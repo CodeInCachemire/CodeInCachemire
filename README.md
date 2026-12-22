@@ -18,7 +18,7 @@ Software Engineering · Cloud & DevOps · Agentic AI
 
 I'm a Software & DevOps Engineering Intern at Deutsche Telekom Security and a final-year CS student at Saarland University, working in the Production Infrastructure Team within the Data Analytics & Engineering Chapter.
 
-My interests lie in software engineering, cloud-native infrastructure and agentic AI. At Telekom Security, I work on the end-to-end engineering and deployment of production services on GCP and GKE. My work spans application development and modernization, Terraform-based infrastructure changes, Kubernetes deployments, CI/CD automation, GitOps, HTTPS/TLS configuration, NGINX reverse proxies, API gateway management, secrets management, and production monitoring.
+My interests lie in software engineering, cloud-native infrastructure and agentic AI. At Telekom Security, I work on the end-to-end engineering and deployment of production services on GCP and GKE. My work spans application development and modernization, Terraform-based infrastructure changes, Kubernetes deployments, CI/CD automation, GitOps, NGINX reverse proxies configuration, API gateway management, secrets management, and production monitoring.
 
 This gives me hands-on experience across the entire service lifecycle, from application development and infrastructure provisioning to production delivery and operations.
 
@@ -34,7 +34,7 @@ Even outside work, I enjoy building software across different layers of the stac
 *Data Analytics & Engineering Chapter · Production Infrastructure Team*  
 *October 2026 – Present · Bonn, Germany*
 
-- Engineer, deploy and operate enterprise services end-to-end on GCP and GKE, covering backend development, Terraform-based infrastructure provisioning, Kubernetes workloads, HTTPS/TLS, reverse proxies and API gateways.
+- Engineer, deploy and operate enterprise services end-to-end on GCP and GKE, covering backend development, Terraform-based infrastructure provisioning, Kubernetes workloads, HTTPS/TLS/reverse proxies and API gateways.
 - Modernize legacy applications and infrastructure into highly available, Kubernetes-native, GitOps-managed architectures, ensuring service reliability, scalability and maintainability.
 - Design and implement automated CI/CD pipelines covering application builds, infrastructure configuration, unit and integration testing, end-to-end validation, and production deployments.
 - Engineer declarative API management infrastructure, including routing, authentication, authorization, consumer provisioning, credential synchronization and distributed rate limiting.
